@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.Python
+*.egg-info/
+dist/
+build/
+
+# 大体积媒体（勿提交 GitHub，见飞书原文或本地 assets）
+*.mp4
+*.wav
+*.mov
+*.avi
+
+# Whisper 转写中间产物（保留 txt/srt 可选，音频体积大）
+resource_video/_frames/audio.wav
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# 环境
+.env
+.env.*
